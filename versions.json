@@ -1,10 +1,10 @@
 {
-  "generatedAt" : "2026-10-17T23:30:05Z",
+  "generatedAt" : "2026-11-30T01:30:15Z",
   "schemaVersion" : 1,
   "vendors" : [
     {
       "canonical" : "Baby Audio",
-      "checkedAt" : "2026-10-17T23:30:05Z",
+      "checkedAt" : "2026-11-30T01:30:15Z",
       "key" : "babyaudio",
       "products" : [
         {
@@ -54,7 +54,7 @@
           "name" : "HyperWarp",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/babyaud.io\/downloads",
-          "version" : "1.0.1"
+          "version" : "1.1.1"
         },
         {
           "match" : "iheartny",
@@ -164,7 +164,7 @@
     },
     {
       "canonical" : "FabFilter",
-      "checkedAt" : "2026-10-17T23:30:05Z",
+      "checkedAt" : "2026-11-30T01:30:15Z",
       "key" : "fabfilter",
       "products" : [
         {
@@ -256,7 +256,7 @@
           "name" : "Twin 3",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/www.fabfilter.com\/download",
-          "version" : "3.07"
+          "version" : "3.10"
         },
         {
           "match" : "volcano3",
@@ -271,7 +271,7 @@
     },
     {
       "canonical" : "iZotope",
-      "checkedAt" : "2026-10-17T23:30:05Z",
+      "checkedAt" : "2026-11-30T01:30:15Z",
       "key" : "izotope",
       "products" : [
         {
@@ -279,28 +279,28 @@
           "name" : "nectar",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/www.izotope.com\/pages\/release-notes\/nectar",
-          "version" : "4.2.0"
+          "version" : "5.0.0"
         },
         {
           "match" : "neutron",
           "name" : "neutron",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/www.izotope.com\/pages\/release-notes\/neutron",
-          "version" : "5.2.0"
+          "version" : "5.3.0"
         },
         {
           "match" : "ozone",
           "name" : "ozone",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/www.izotope.com\/pages\/release-notes\/ozone-standard",
-          "version" : "12.1.0"
+          "version" : "12.2.0"
         },
         {
           "match" : "rx",
           "name" : "rx",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/www.izotope.com\/pages\/release-notes\/rx-advanced",
-          "version" : "12.0.0"
+          "version" : "12.1.0"
         }
       ],
       "sharedVersion" : null,
@@ -324,7 +324,7 @@
     },
     {
       "canonical" : "LiquidSonics",
-      "checkedAt" : "2026-10-17T23:30:05Z",
+      "checkedAt" : "2026-11-30T01:30:15Z",
       "key" : "liquidsonics",
       "products" : [
         {
@@ -417,7 +417,7 @@
     },
     {
       "canonical" : "MeldaProduction",
-      "checkedAt" : "2026-10-17T23:30:05Z",
+      "checkedAt" : "2026-11-30T01:30:15Z",
       "key" : "meldaproduction",
       "products" : [
 
@@ -427,7 +427,7 @@
     },
     {
       "canonical" : "oeksound",
-      "checkedAt" : "2026-10-17T23:30:05Z",
+      "checkedAt" : "2026-11-30T01:30:15Z",
       "key" : "oeksound",
       "products" : [
         {
@@ -435,14 +435,14 @@
           "name" : "bloom",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/oeksound.com\/downloads",
-          "version" : "1.1.3"
+          "version" : "1.1.4"
         },
         {
           "match" : "soothe3",
           "name" : "soothe3",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/oeksound.com\/downloads",
-          "version" : "1.0.5"
+          "version" : "1.0.6"
         }
       ],
       "sharedVersion" : null,
@@ -514,7 +514,7 @@
     },
     {
       "canonical" : "Solid State Logic",
-      "checkedAt" : "2026-10-17T23:30:05Z",
+      "checkedAt" : "2026-11-30T01:30:15Z",
       "key" : "solidstatelogic",
       "products" : [
         {
@@ -651,7 +651,7 @@
     },
     {
       "canonical" : "Soundtoys",
-      "checkedAt" : "2026-10-17T23:30:05Z",
+      "checkedAt" : "2026-11-30T01:30:15Z",
       "key" : "soundtoys",
       "products" : [
 
@@ -677,7 +677,7 @@
     },
     {
       "canonical" : "Universal Audio",
-      "checkedAt" : "2026-10-17T23:30:05Z",
+      "checkedAt" : "2026-11-30T01:30:15Z",
       "key" : "universalaudio",
       "products" : [
 
@@ -687,7 +687,7 @@
     },
     {
       "canonical" : "Valhalla DSP",
-      "checkedAt" : "2026-10-17T23:30:05Z",
+      "checkedAt" : "2026-11-30T01:30:15Z",
       "key" : "valhalladsp",
       "products" : [
         {
@@ -702,7 +702,7 @@
           "name" : "Supermassive",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/valhalladsp.com\/feed\/",
-          "version" : "5.0.0"
+          "version" : "6.0.1"
         },
         {
           "match" : "vintageverb",
@@ -717,7 +717,7 @@
     },
     {
       "canonical" : "Waves",
-      "checkedAt" : "2026-10-17T23:30:05Z",
+      "checkedAt" : "2026-11-30T01:30:15Z",
       "key" : "waves",
       "products" : [
 
@@ -743,7 +743,7 @@
     },
     {
       "canonical" : "Zynaptiq",
-      "checkedAt" : "2026-10-17T23:30:05Z",
+      "checkedAt" : "2026-11-30T01:30:15Z",
       "key" : "zynaptiq",
       "products" : [
         {
