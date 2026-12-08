@@ -1,10 +1,10 @@
 {
-  "generatedAt" : "2026-12-07T23:30:05Z",
+  "generatedAt" : "2026-12-08T23:30:02Z",
   "schemaVersion" : 1,
   "vendors" : [
     {
       "canonical" : "Baby Audio",
-      "checkedAt" : "2026-12-07T23:30:05Z",
+      "checkedAt" : "2026-12-08T23:30:02Z",
       "key" : "babyaudio",
       "products" : [
         {
@@ -164,7 +164,7 @@
     },
     {
       "canonical" : "FabFilter",
-      "checkedAt" : "2026-12-07T23:30:05Z",
+      "checkedAt" : "2026-12-08T23:30:02Z",
       "key" : "fabfilter",
       "products" : [
         {
@@ -271,7 +271,7 @@
     },
     {
       "canonical" : "iZotope",
-      "checkedAt" : "2026-12-07T23:30:05Z",
+      "checkedAt" : "2026-12-08T23:30:02Z",
       "key" : "izotope",
       "products" : [
         {
@@ -324,7 +324,7 @@
     },
     {
       "canonical" : "LiquidSonics",
-      "checkedAt" : "2026-12-07T23:30:05Z",
+      "checkedAt" : "2026-12-08T23:30:02Z",
       "key" : "liquidsonics",
       "products" : [
         {
@@ -346,7 +346,7 @@
           "name" : "HD Cart",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/www.liquidsonics.com\/downloads\/",
-          "version" : "1.3.8"
+          "version" : "1.3.9"
         },
         {
           "match" : "illusion",
@@ -374,7 +374,7 @@
           "name" : "M7 Link",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/www.liquidsonics.com\/downloads\/",
-          "version" : "1.2.8"
+          "version" : "1.2.9"
         },
         {
           "match" : "reverberate",
@@ -402,14 +402,14 @@
           "name" : "Tai Chi",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/www.liquidsonics.com\/downloads\/",
-          "version" : "1.6.2"
+          "version" : "1.6.3"
         },
         {
           "match" : "taichilite",
           "name" : "Tai Chi Lite",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/www.liquidsonics.com\/downloads\/",
-          "version" : "1.6.2"
+          "version" : "1.6.3"
         }
       ],
       "sharedVersion" : null,
@@ -417,17 +417,17 @@
     },
     {
       "canonical" : "MeldaProduction",
-      "checkedAt" : "2026-12-07T23:30:05Z",
+      "checkedAt" : "2026-12-08T23:30:02Z",
       "key" : "meldaproduction",
       "products" : [
 
       ],
-      "sharedVersion" : "17.10.01",
+      "sharedVersion" : "18.00.01",
       "source" : "scrape"
     },
     {
       "canonical" : "oeksound",
-      "checkedAt" : "2026-12-07T23:30:05Z",
+      "checkedAt" : "2026-12-08T23:30:02Z",
       "key" : "oeksound",
       "products" : [
         {
@@ -435,14 +435,14 @@
           "name" : "bloom",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/oeksound.com\/downloads",
-          "version" : "1.1.4"
+          "version" : "1.2.0"
         },
         {
           "match" : "soothe3",
           "name" : "soothe3",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/oeksound.com\/downloads",
-          "version" : "1.0.6"
+          "version" : "1.1.0"
         }
       ],
       "sharedVersion" : null,
@@ -514,7 +514,7 @@
     },
     {
       "canonical" : "Solid State Logic",
-      "checkedAt" : "2026-12-07T23:30:05Z",
+      "checkedAt" : "2026-12-08T23:30:02Z",
       "key" : "solidstatelogic",
       "products" : [
         {
@@ -651,7 +651,7 @@
     },
     {
       "canonical" : "Soundtoys",
-      "checkedAt" : "2026-12-07T23:30:05Z",
+      "checkedAt" : "2026-12-08T23:30:02Z",
       "key" : "soundtoys",
       "products" : [
 
@@ -677,17 +677,17 @@
     },
     {
       "canonical" : "Universal Audio",
-      "checkedAt" : "2026-12-07T23:30:05Z",
+      "checkedAt" : "2026-12-08T23:30:02Z",
       "key" : "universalaudio",
       "products" : [
 
       ],
-      "sharedVersion" : "12.0",
+      "sharedVersion" : "12.1.0",
       "source" : "scrape"
     },
     {
       "canonical" : "Valhalla DSP",
-      "checkedAt" : "2026-12-07T23:30:05Z",
+      "checkedAt" : "2026-12-08T23:30:02Z",
       "key" : "valhalladsp",
       "products" : [
         {
@@ -717,7 +717,7 @@
     },
     {
       "canonical" : "Waves",
-      "checkedAt" : "2026-12-07T23:30:05Z",
+      "checkedAt" : "2026-12-08T23:30:02Z",
       "key" : "waves",
       "products" : [
 
@@ -743,7 +743,7 @@
     },
     {
       "canonical" : "Zynaptiq",
-      "checkedAt" : "2026-12-07T23:30:05Z",
+      "checkedAt" : "2026-12-08T23:30:02Z",
       "key" : "zynaptiq",
       "products" : [
         {
