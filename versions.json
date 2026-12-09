@@ -1,10 +1,10 @@
 {
-  "generatedAt" : "2026-12-08T23:30:02Z",
+  "generatedAt" : "2026-12-09T23:30:05Z",
   "schemaVersion" : 1,
   "vendors" : [
     {
       "canonical" : "Baby Audio",
-      "checkedAt" : "2026-12-08T23:30:02Z",
+      "checkedAt" : "2026-12-09T23:30:05Z",
       "key" : "babyaudio",
       "products" : [
         {
@@ -164,7 +164,7 @@
     },
     {
       "canonical" : "FabFilter",
-      "checkedAt" : "2026-12-08T23:30:02Z",
+      "checkedAt" : "2026-12-09T23:30:05Z",
       "key" : "fabfilter",
       "products" : [
         {
@@ -271,7 +271,7 @@
     },
     {
       "canonical" : "iZotope",
-      "checkedAt" : "2026-12-08T23:30:02Z",
+      "checkedAt" : "2026-12-09T23:30:05Z",
       "key" : "izotope",
       "products" : [
         {
@@ -324,7 +324,7 @@
     },
     {
       "canonical" : "LiquidSonics",
-      "checkedAt" : "2026-12-08T23:30:02Z",
+      "checkedAt" : "2026-12-09T23:30:05Z",
       "key" : "liquidsonics",
       "products" : [
         {
@@ -332,14 +332,14 @@
           "name" : "Cinematic Rooms",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/www.liquidsonics.com\/downloads\/",
-          "version" : "1.3.9"
+          "version" : "1.3.10"
         },
         {
           "match" : "cinematicroomsprofessional",
           "name" : "Cinematic Rooms Professional",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/www.liquidsonics.com\/downloads\/",
-          "version" : "1.3.9"
+          "version" : "1.3.10"
         },
         {
           "match" : "hdcart",
@@ -353,21 +353,21 @@
           "name" : "Illusion",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/www.liquidsonics.com\/downloads\/",
-          "version" : "1.4.6"
+          "version" : "1.4.7"
         },
         {
           "match" : "lustrousplates",
           "name" : "Lustrous Plates",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/www.liquidsonics.com\/downloads\/",
-          "version" : "1.3.7"
+          "version" : "1.3.8"
         },
         {
           "match" : "lustrousplatessurround",
           "name" : "Lustrous Plates Surround",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/www.liquidsonics.com\/downloads\/",
-          "version" : "1.3.7"
+          "version" : "1.3.8"
         },
         {
           "match" : "m7link",
@@ -381,21 +381,21 @@
           "name" : "Reverberate",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/www.liquidsonics.com\/downloads\/",
-          "version" : "3.4.6"
+          "version" : "3.4.7"
         },
         {
           "match" : "seventhheaven",
           "name" : "Seventh Heaven",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/www.liquidsonics.com\/downloads\/",
-          "version" : "1.5.8"
+          "version" : "1.5.10"
         },
         {
           "match" : "seventhheavenprofessional",
           "name" : "Seventh Heaven Professional",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/www.liquidsonics.com\/downloads\/",
-          "version" : "1.5.8"
+          "version" : "1.5.10"
         },
         {
           "match" : "taichi",
@@ -417,7 +417,7 @@
     },
     {
       "canonical" : "MeldaProduction",
-      "checkedAt" : "2026-12-08T23:30:02Z",
+      "checkedAt" : "2026-12-09T23:30:05Z",
       "key" : "meldaproduction",
       "products" : [
 
@@ -427,7 +427,7 @@
     },
     {
       "canonical" : "oeksound",
-      "checkedAt" : "2026-12-08T23:30:02Z",
+      "checkedAt" : "2026-12-09T23:30:05Z",
       "key" : "oeksound",
       "products" : [
         {
@@ -514,7 +514,7 @@
     },
     {
       "canonical" : "Solid State Logic",
-      "checkedAt" : "2026-12-08T23:30:02Z",
+      "checkedAt" : "2026-12-09T23:30:05Z",
       "key" : "solidstatelogic",
       "products" : [
         {
@@ -651,7 +651,7 @@
     },
     {
       "canonical" : "Soundtoys",
-      "checkedAt" : "2026-12-08T23:30:02Z",
+      "checkedAt" : "2026-12-09T23:30:05Z",
       "key" : "soundtoys",
       "products" : [
 
@@ -677,7 +677,7 @@
     },
     {
       "canonical" : "Universal Audio",
-      "checkedAt" : "2026-12-08T23:30:02Z",
+      "checkedAt" : "2026-12-09T23:30:05Z",
       "key" : "universalaudio",
       "products" : [
 
@@ -687,7 +687,7 @@
     },
     {
       "canonical" : "Valhalla DSP",
-      "checkedAt" : "2026-12-08T23:30:02Z",
+      "checkedAt" : "2026-12-09T23:30:05Z",
       "key" : "valhalladsp",
       "products" : [
         {
@@ -717,7 +717,7 @@
     },
     {
       "canonical" : "Waves",
-      "checkedAt" : "2026-12-08T23:30:02Z",
+      "checkedAt" : "2026-12-09T23:30:05Z",
       "key" : "waves",
       "products" : [
 
@@ -743,7 +743,7 @@
     },
     {
       "canonical" : "Zynaptiq",
-      "checkedAt" : "2026-12-08T23:30:02Z",
+      "checkedAt" : "2026-12-09T23:30:05Z",
       "key" : "zynaptiq",
       "products" : [
         {
