@@ -1,10 +1,10 @@
 {
-  "generatedAt" : "2026-12-14T23:30:02Z",
+  "generatedAt" : "2026-12-15T23:30:00Z",
   "schemaVersion" : 1,
   "vendors" : [
     {
       "canonical" : "Baby Audio",
-      "checkedAt" : "2026-12-14T23:30:02Z",
+      "checkedAt" : "2026-12-15T23:30:00Z",
       "key" : "babyaudio",
       "products" : [
         {
@@ -164,7 +164,7 @@
     },
     {
       "canonical" : "FabFilter",
-      "checkedAt" : "2026-12-14T23:30:02Z",
+      "checkedAt" : "2026-12-15T23:30:00Z",
       "key" : "fabfilter",
       "products" : [
         {
@@ -271,7 +271,7 @@
     },
     {
       "canonical" : "iZotope",
-      "checkedAt" : "2026-12-14T23:30:02Z",
+      "checkedAt" : "2026-12-15T23:30:00Z",
       "key" : "izotope",
       "products" : [
         {
@@ -324,7 +324,7 @@
     },
     {
       "canonical" : "LiquidSonics",
-      "checkedAt" : "2026-12-14T23:30:02Z",
+      "checkedAt" : "2026-12-15T23:30:00Z",
       "key" : "liquidsonics",
       "products" : [
         {
@@ -417,17 +417,17 @@
     },
     {
       "canonical" : "MeldaProduction",
-      "checkedAt" : "2026-12-14T23:30:02Z",
+      "checkedAt" : "2026-12-15T23:30:00Z",
       "key" : "meldaproduction",
       "products" : [
 
       ],
-      "sharedVersion" : "18.00.01",
+      "sharedVersion" : "18.00.02",
       "source" : "scrape"
     },
     {
       "canonical" : "oeksound",
-      "checkedAt" : "2026-12-14T23:30:02Z",
+      "checkedAt" : "2026-12-15T23:30:00Z",
       "key" : "oeksound",
       "products" : [
         {
@@ -514,7 +514,7 @@
     },
     {
       "canonical" : "Solid State Logic",
-      "checkedAt" : "2026-12-14T23:30:02Z",
+      "checkedAt" : "2026-12-15T23:30:00Z",
       "key" : "solidstatelogic",
       "products" : [
         {
@@ -522,14 +522,14 @@
           "name" : "360 Link",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/support.solidstatelogic.com\/api\/v2\/help_center\/articles\/4849510029085.json",
-          "version" : "1.4.8"
+          "version" : "1.5.1"
         },
         {
           "match" : "360linkbuscomp",
           "name" : "360 Link Bus Comp",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/support.solidstatelogic.com\/api\/v2\/help_center\/articles\/4849510029085.json",
-          "version" : "1.3.9"
+          "version" : "1.4.1"
         },
         {
           "match" : "360linkbuscompressor",
@@ -543,7 +543,7 @@
           "name" : "4K B",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/support.solidstatelogic.com\/api\/v2\/help_center\/articles\/4849510029085.json",
-          "version" : "1.9.8"
+          "version" : "1.11.1"
         },
         {
           "match" : "4kbchannelstrip",
@@ -557,14 +557,14 @@
           "name" : "4K E",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/support.solidstatelogic.com\/api\/v2\/help_center\/articles\/4849510029085.json",
-          "version" : "1.6.8"
+          "version" : "1.8.1"
         },
         {
           "match" : "4kg",
           "name" : "4K G",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/support.solidstatelogic.com\/api\/v2\/help_center\/articles\/4849510029085.json",
-          "version" : "1.2.7"
+          "version" : "1.4.1"
         },
         {
           "match" : "buscompressor",
@@ -578,42 +578,42 @@
           "name" : "Bus Compressor 2",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/support.solidstatelogic.com\/api\/v2\/help_center\/articles\/4849510029085.json",
-          "version" : "1.9.6"
+          "version" : "1.10.1"
         },
         {
           "match" : "channelstrip2",
           "name" : "Channel Strip 2",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/support.solidstatelogic.com\/api\/v2\/help_center\/articles\/4849510029085.json",
-          "version" : "2.10.6"
+          "version" : "2.11.1"
         },
         {
           "match" : "harrison32classicchannelstrip",
           "name" : "Harrison 32 Classic Channel Strip",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/support.solidstatelogic.com\/api\/v2\/help_center\/articles\/4849510029085.json",
-          "version" : "2.0.20"
+          "version" : "2.1.2"
         },
         {
           "match" : "meter",
           "name" : "Meter",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/support.solidstatelogic.com\/api\/v2\/help_center\/articles\/4849510029085.json",
-          "version" : "1.6.6"
+          "version" : "1.7.1"
         },
         {
           "match" : "meterpro",
           "name" : "Meter Pro",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/support.solidstatelogic.com\/api\/v2\/help_center\/articles\/4849510029085.json",
-          "version" : "1.3.7"
+          "version" : "1.4.1"
         },
         {
           "match" : "ssl360",
           "name" : "SSL 360°",
           "paidUpgradeFrom" : null,
           "url" : "https:\/\/support.solidstatelogic.com\/api\/v2\/help_center\/articles\/4849510029085.json",
-          "version" : "2.1.12"
+          "version" : "2.2.12"
         },
         {
           "match" : "sslmeter",
@@ -651,7 +651,7 @@
     },
     {
       "canonical" : "Soundtoys",
-      "checkedAt" : "2026-12-14T23:30:02Z",
+      "checkedAt" : "2026-12-15T23:30:00Z",
       "key" : "soundtoys",
       "products" : [
 
@@ -677,7 +677,7 @@
     },
     {
       "canonical" : "Universal Audio",
-      "checkedAt" : "2026-12-14T23:30:02Z",
+      "checkedAt" : "2026-12-15T23:30:00Z",
       "key" : "universalaudio",
       "products" : [
 
@@ -687,7 +687,7 @@
     },
     {
       "canonical" : "Valhalla DSP",
-      "checkedAt" : "2026-12-14T23:30:02Z",
+      "checkedAt" : "2026-12-15T23:30:00Z",
       "key" : "valhalladsp",
       "products" : [
         {
@@ -717,7 +717,7 @@
     },
     {
       "canonical" : "Waves",
-      "checkedAt" : "2026-12-14T23:30:02Z",
+      "checkedAt" : "2026-12-15T23:30:00Z",
       "key" : "waves",
       "products" : [
 
@@ -743,7 +743,7 @@
     },
     {
       "canonical" : "Zynaptiq",
-      "checkedAt" : "2026-12-14T23:30:02Z",
+      "checkedAt" : "2026-12-15T23:30:00Z",
       "key" : "zynaptiq",
       "products" : [
         {
